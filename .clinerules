@@ -1,0 +1,8 @@
+- Always use TailwindCSS, never plain CSS.
+- Prefer Radix UI primitives.
+- All components go in src/components/.
+- Never commit without running `npm run typecheck`.
+- Use TanStack Query for data fetching.
+
+# MCP sandbox rule
+When agent_developer returns a `sandboxPath`, all file edits MUST be made inside that sandbox directory, never in the projectRoot. Use absolute paths starting with the sandboxPath. Do not touch files in projectRoot.
